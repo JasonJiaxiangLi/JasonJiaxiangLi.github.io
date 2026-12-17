@@ -45,28 +45,28 @@ My research bridges optimization, operations research, and AI. I develop mathema
     <li class="news-item">
       <span class="news-date">October 2026</span>
       <div class="news-copy">
-        Our paper <span class="paper-title">Why Muon Outperforms Adam: A Curvature Perspective</span> has been accepted to <strong>NeurIPS 2026</strong>. Congratulations to all my collaborators! I will travel to <strong>Atlanta</strong> in <strong>December</strong> for the conference. If you'll be there too, feel free to reach out&mdash;I'd love to catch up!
+        Our paper <span class="paper-title"><a href="https://arxiv.org/abs/2606.04662">Why Muon Outperforms Adam: A Curvature Perspective</a></span> has been accepted to <strong>NeurIPS 2026</strong>. Congratulations to all my collaborators! I will travel to <strong>Atlanta</strong> in <strong>December</strong> for the conference. If you'll be there too, feel free to reach out&mdash;I'd love to catch up!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">October 2026</span>
       <div class="news-copy">
-        I will be back in <strong>San Francisco</strong> attending the <strong>INFORMS Annual Meeting</strong> from <strong>October 31 to November 4</strong>. Feel free to reach out for coffee or a chat!
+        I will be back in <strong>San Francisco</strong> attending the <strong><a href="https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/2026-INFORMS-Annual-Meeting">INFORMS Annual Meeting</a></strong> from <strong>October 31 to November 4</strong>. Feel free to reach out for coffee or a chat!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">August 2026</span>
       <div class="news-copy">
-        Starting my new position as an <strong>Assistant Professor</strong> in the Grado Department of Industrial and Systems Engineering at <strong>Virginia Tech</strong>!
+        Starting my new position as an <strong>Assistant Professor</strong> in the Grado Department of Industrial and Systems Engineering at <strong><a href="https://www.ise.vt.edu/people/faculty/jason-li.html">Virginia Tech</a></strong>!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">June 2026</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Adaptive Rank Control for Robust Reinforcement Learning</span> is accepted by <strong>Transactions on Machine Learning Research</strong>. Congratulations to all my collaborators!
+        Paper <span class="paper-title"><a href="https://openreview.net/forum?id=lG7VizZQcS">Adaptive Rank Control for Robust Reinforcement Learning</a></span> is accepted by <strong>Transactions on Machine Learning Research</strong>. Congratulations to all my collaborators!
       </div>
     </li>
 
@@ -75,8 +75,8 @@ My research bridges optimization, operations research, and AI. I develop mathema
       <div class="news-copy">
         Two papers are accepted by <strong>ICML 2026</strong>. Congratulations to all my collaborators!
         <ul class="news-papers">
-          <li><span class="paper-title">A minimalist optimizer design for LLM pretraining</span></li>
-          <li><span class="paper-title">A Tale of Two Problems: Multi-Task Bilevel Learning Meets Equality Constrained Multi-Objective Optimization</span></li>
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2506.16659">A minimalist optimizer design for LLM pretraining</a></span></li>
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2605.09094">A Tale of Two Problems: Multi-Task Bilevel Learning Meets Equality Constrained Multi-Objective Optimization</a></span></li>
         </ul>
       </div>
     </li>
@@ -84,40 +84,40 @@ My research bridges optimization, operations research, and AI. I develop mathema
     <li class="news-item">
       <span class="news-date">January 2026</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Muon Outperforms Adam in Tail-End Associative Memory Learning</span> is accepted by <strong>ICLR 2026</strong>. Congratulations to all my collaborators!
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2509.26030">Muon Outperforms Adam in Tail-End Associative Memory Learning</a></span> is accepted by <strong>ICLR 2026</strong>. Congratulations to all my collaborators!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">August 2025</span>
-      <div class="news-copy">Starting my new job as Research Scientist at <strong>Meta</strong>!</div>
+      <div class="news-copy">Starting my new job as Research Scientist at <strong><a href="https://ai.meta.com/research/">Meta</a></strong>!</div>
     </li>
 
     <li class="news-item">
       <span class="news-date">February 2025</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Problem-Parameter-Free Decentralized Nonconvex Stochastic Optimization</span> is accepted by <strong>Pacific Journal of Optimization</strong>.
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2402.08821">Problem-Parameter-Free Decentralized Nonconvex Stochastic Optimization</a></span> is accepted by <strong>Pacific Journal of Optimization</strong>.
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">January 2025</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Joint Demonstration and Preference Learning Improves Policy Alignment with Human Feedback</span> is accepted by <strong>ICLR 2025</strong> (<strong>Spotlight</strong>). Congratulations to all my collaborators!
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2406.06874">Joint Demonstration and Preference Learning Improves Policy Alignment with Human Feedback</a></span> is accepted by <strong>ICLR 2025</strong> (<strong>Spotlight</strong>). Congratulations to all my collaborators!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">January 2025</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Riemannian Bilevel Optimization</span> is accepted by <strong>Journal of Machine Learning Research</strong>!
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2402.02019">Riemannian Bilevel Optimization</a></span> is accepted by <strong>Journal of Machine Learning Research</strong>!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">November 2024</span>
       <div class="news-copy">
-        Paper <span class="paper-title">A Riemannian ADMM</span> is accepted by <strong>Mathematics of Operations Research</strong>!
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2211.02163">A Riemannian ADMM</a></span> is accepted by <strong>Mathematics of Operations Research</strong>!
       </div>
     </li>
 
@@ -126,35 +126,35 @@ My research bridges optimization, operations research, and AI. I develop mathema
       <div class="news-copy">
         Two papers are accepted by <strong>NeurIPS 2024</strong>. Congratulations to all my collaborators!
         <ul class="news-papers">
-          <li><span class="paper-title">Getting More Juice Out of the SFT Data: Reward Learning from Human Demonstration Improves SFT for LLM Alignment</span></li>
-          <li><span class="paper-title">SLTrain: a sparse plus low-rank approach for parameter and memory efficient pretraining</span></li>
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2405.17888">Getting More Juice Out of the SFT Data: Reward Learning from Human Demonstration Improves SFT for LLM Alignment</a></span></li>
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2406.02214">SLTrain: a sparse plus low-rank approach for parameter and memory efficient pretraining</a></span></li>
         </ul>
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">August 2024</span>
-      <div class="news-copy">I'm very happy to receive the <strong>INFORMS Computing Society Prize</strong>!</div>
+      <div class="news-copy">I'm very happy to receive the <strong><a href="https://www.informs.org/Recognizing-Excellence/Award-Recipients/Jiaxiang-Li">INFORMS Computing Society Prize</a></strong>!</div>
     </li>
 
     <li class="news-item">
       <span class="news-date">August 2024</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Zeroth-order Riemannian Averaging Stochastic Approximation Algorithms</span> is accepted by <strong>SIAM Journal on Optimization</strong>!
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2309.14506">Zeroth-order Riemannian Averaging Stochastic Approximation Algorithms</a></span> is accepted by <strong>SIAM Journal on Optimization</strong>!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">July 2024</span>
       <div class="news-copy">
-        A new grant <span class="paper-title">Bi-Level Optimization for Hierarchical Machine Learning Problems: Models, Algorithms and Applications</span> is awarded from <strong>NSF</strong>. I'm excited to be the co-PI of this project with Prof Hong!
+        A new grant <span class="paper-title"><a href="https://experts.umn.edu/en/projects/bi-level-optimization-for-hierarchical-machine-learning-problems-/">Bi-Level Optimization for Hierarchical Machine Learning Problems: Models, Algorithms and Applications</a></span> is awarded from <strong>NSF</strong>. I'm excited to be the co-PI of this project with Prof Hong!
       </div>
     </li>
 
     <li class="news-item">
       <span class="news-date">May 2024</span>
       <div class="news-copy">
-        Paper <span class="paper-title">Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark</span> is accepted by <strong>ICML 2024</strong>. Congratulations to all my collaborators!
+        Paper <span class="paper-title"><a href="https://arxiv.org/abs/2402.11592">Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark</a></span> is accepted by <strong>ICML 2024</strong>. Congratulations to all my collaborators!
       </div>
     </li>
   </ul>
