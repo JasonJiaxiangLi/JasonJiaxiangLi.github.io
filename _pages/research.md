@@ -39,8 +39,8 @@ I am especially interested in questions such as:
 
 ## Recent Highlights
 
-- **Demystifying Manifold Constraints in LLM Pre-training.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2605.04418)\]
-- **Towards joint scaling laws with optimal batch size schedules.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2607.27731)\]
+- **Demystifying Manifold Constraints in LLM Pre-training.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2605.04418)\] \[[Blog](https://erstinan.github.io/blog/macro/)\]
+- **Towards joint scaling laws with optimal batch size schedules.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2607.27731)\] \[[Blog]({{ '/blog/adaptive-batch-size/' | relative_url }})\]
 - **When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2611.27125)\]
 - **On Relatively Smooth Optimization over Riemannian Manifolds.** *Mathematics of Operations Research* (accepted) \[[PDF](https://arxiv.org/pdf/2508.03048)\]
 - **A minimalist optimizer design for LLM pretraining.** *ICML 2026* \[[PDF](https://arxiv.org/pdf/2506.16659)\]
