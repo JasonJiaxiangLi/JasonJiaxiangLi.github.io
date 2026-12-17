@@ -9,7 +9,7 @@ redirect_from:
 
 For a complete and frequently updated bibliography, please see my [Google Scholar](https://scholar.google.com/citations?user=h5OWvc0AAAAJ&hl=en). I keep this page as a compact research summary rather than a duplicate publication database.
 
-*Last manually curated: August 2026.*
+*Last manually curated: December 2026.*
 
 My research studies the two-way interaction between optimization, operations research, and artificial intelligence. My established work develops optimization principles and algorithms for building modern AI systems. I am also developing a complementary research direction that uses AI to improve optimization algorithms and operational decision-making.
 
@@ -39,7 +39,10 @@ I am especially interested in questions such as:
 
 ## Recent Highlights
 
-- **Towards joint scaling laws with optimal batch size schedules.** *Preprint, 2026* \[[PDF](https://arxiv.org/pdf/2607.27731)\]
+- **Demystifying Manifold Constraints in LLM Pre-training.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2605.04418)\]
+- **Towards joint scaling laws with optimal batch size schedules.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2607.27731)\]
+- **When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation.** *ICLR 2027* \[[PDF](https://arxiv.org/pdf/2611.27125)\]
+- **On Relatively Smooth Optimization over Riemannian Manifolds.** *Mathematics of Operations Research* (accepted) \[[PDF](https://arxiv.org/pdf/2508.03048)\]
 - **A minimalist optimizer design for LLM pretraining.** *ICML 2026* \[[PDF](https://arxiv.org/pdf/2506.16659)\]
 - **A Tale of Two Problems: Multi-Task Bilevel Learning Meets Equality Constrained Multi-Objective Optimization.** *ICML 2026*
 - **Muon Outperforms Adam in Tail-End Associative Memory Learning.** *ICLR 2026* \[[PDF](https://arxiv.org/pdf/2509.26030v2)\]

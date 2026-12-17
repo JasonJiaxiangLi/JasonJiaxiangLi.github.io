@@ -17,6 +17,25 @@ My research bridges optimization, operations research, and AI. I develop mathema
 <div class="news-panel">
   <ul class="news-list">
     <li class="news-item">
+      <span class="news-date">December 2026</span>
+      <div class="news-copy">
+        Three of our papers were accepted to <strong>ICLR 2027</strong>!
+        <ul class="news-papers">
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2605.04418">Demystifying Manifold Constraints in LLM Pre-training</a></span></li>
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2607.27731">Towards joint scaling laws with optimal batch size schedules</a></span></li>
+          <li><span class="paper-title"><a href="https://arxiv.org/abs/2611.27125">When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation</a></span></li>
+        </ul>
+      </div>
+    </li>
+
+    <li class="news-item">
+      <span class="news-date">December 2026</span>
+      <div class="news-copy">
+        Our paper <span class="paper-title"><a href="https://arxiv.org/abs/2508.03048">On Relatively Smooth Optimization over Riemannian Manifolds</a></span> has been accepted for publication in <strong>Mathematics of Operations Research</strong>!
+      </div>
+    </li>
+
+    <li class="news-item">
       <span class="news-date">November 2026</span>
       <div class="news-copy">
         Check out <a href="https://erstinan.github.io/blog/macro/">Demystifying Manifold Constraints in LLM Pre-training</a>, an interactive walkthrough of our MACRO research with visual explanations of normalization, weight decay, and low-precision training. Thanks to my collaborator <strong>Kang An</strong> for putting it together!
