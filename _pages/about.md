@@ -59,7 +59,7 @@ My research bridges optimization, operations research, and AI. I develop mathema
     <li class="news-item">
       <span class="news-date">August 2026</span>
       <div class="news-copy">
-        Starting my new position as an <strong>Assistant Professor</strong> in the Grado Department of Industrial and Systems Engineering at <strong><a href="https://www.ise.vt.edu/people/faculty/jason-li.html">Virginia Tech</a></strong>!
+        Starting my new position as an <strong>Assistant Professor</strong> in the <a href="https://www.ise.vt.edu/">Grado Department of Industrial and Systems Engineering</a> at <strong><a href="https://www.ise.vt.edu/people/faculty/jason-li.html">Virginia Tech</a></strong>!
       </div>
     </li>
 
@@ -147,7 +147,7 @@ My research bridges optimization, operations research, and AI. I develop mathema
     <li class="news-item">
       <span class="news-date">July 2024</span>
       <div class="news-copy">
-        A new grant <span class="paper-title"><a href="https://experts.umn.edu/en/projects/bi-level-optimization-for-hierarchical-machine-learning-problems-/">Bi-Level Optimization for Hierarchical Machine Learning Problems: Models, Algorithms and Applications</a></span> is awarded from <strong>NSF</strong>. I'm excited to be the co-PI of this project with Prof Hong!
+        A new grant <span class="paper-title"><a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2426064">Bi-Level Optimization for Hierarchical Machine Learning Problems: Models, Algorithms and Applications</a></span> is awarded from <strong>NSF</strong>. I'm excited to be the co-PI of this project with Prof Hong!
       </div>
     </li>
 
